@@ -1,0 +1,16 @@
+/* The Index on a date page (web/templates/index.html), in the site's tokens (site.css). */
+.index-form .help{font-size:12.5px;color:var(--faint)}
+.index-form .steps{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
+.index-form .steps a{text-decoration:none}
+.index-form .steps a:hover{text-decoration:underline}
+.why{max-width:640px;margin-top:6px}
+.why .tbl-wrap,.members-scroll .tbl-wrap{background-color:var(--panel);border-radius:10px;box-shadow:var(--shadow)}
+.cap.shown{margin:12px 0 8px}
+/* The members table scrolls inside its own box, as on the Streamlit page, with its heads kept in view; the box fits a
+   projector-sized window, and scrolling past its end moves the page on. */
+.members-scroll .tbl-wrap{max-height:min(620px,65vh);overflow:auto}
+.members-scroll thead th{position:sticky;top:0;z-index:1}
+@media (max-width:640px){
+  .index-form .steps{margin-left:0}
+  .members-scroll .tbl-wrap{max-height:70vh}
+}

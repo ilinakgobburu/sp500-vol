@@ -1,0 +1,17 @@
+/* The password page of the locked copy (web/static/lock.js), in the site's colors. */
+:root{--bg:#f7f5f0;--ink:#1d1d1b;--muted:#5f5d57;--line:#d9d5cc;--accent:#012169;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ecebe7;--muted:#a9a69f;--line:#3a3935;--accent:#9db4ff;--card:#1e1e1d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main.lock{max-width:420px;margin:12vh auto;padding:28px 24px;background:var(--card);border:1px solid var(--line);
+  border-radius:10px}
+h1{margin:0 0 6px;font-size:22px}
+p{margin:0 0 16px;color:var(--muted);font-size:14px}
+label{display:block;font-size:14px}
+input[type=password]{width:100%;margin:6px 0 12px;padding:10px 12px;font-size:16px;border:1px solid var(--line);
+  border-radius:6px;background:var(--bg);color:var(--ink)}
+.rem{display:flex;gap:8px;align-items:center;margin-bottom:16px;color:var(--muted)}
+button{padding:10px 18px;font-size:15px;border:0;border-radius:6px;background:var(--accent);color:#fff;cursor:pointer}
+@media (prefers-color-scheme:dark){button{color:#141414}}
+#msg{min-height:1.5em;margin:12px 0 0}
+@media (max-width:480px){main.lock{margin:6vh 16px}}

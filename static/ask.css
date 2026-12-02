@@ -1,0 +1,21 @@
+/* The Ask page (web/templates/ask.html), in site.css's tokens: a wide question box, the no-model form's boxes, the
+   "Did you mean...?" buttons and the question lists. */
+.ask-q{flex:1 1 460px}
+.ask-q input[type=text]{width:100%}
+.form .help{margin:10px 0 0}
+.ask-manual .row > label{flex:1 1 240px}
+.ask-manual select,.ask-manual input[type=text],.ask-manual input[type=date],.ask-manual input[type=number]{width:100%}
+table.tbl.ask-types td.l:first-child{font-weight:600;color:var(--heading)}
+.question{margin:4px 0 6px}
+.dym{margin:22px 0 0}
+.dym form{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.dym .cap{margin:8px 0 0}
+details.how > p.kv{margin:12px 0 0}
+ul.ask-list{font-family:var(--font);font-size:14px;line-height:1.5;color:var(--muted);margin:8px 0 0;padding-left:18px}
+ul.ask-list li + li{margin-top:5px}
+#history ul.ask-list{list-style:none;padding-left:0}
+.ask-manual-answer{margin-top:8px}
+/* The answer's own table (the only .tbl-wrap that follows p.answer as a sibling) scrolls inside a fixed height, as
+   Streamlit's st.dataframe frame does, so a 500-row list does not push the SQL and Sources off the screen. */
+p.answer ~ .tbl-wrap{max-height:30rem;overflow-y:auto}
+p.answer ~ .tbl-wrap thead th{position:sticky;top:0;z-index:1}

@@ -1,0 +1,50 @@
+/* The Check your backtest page, in the site's tokens (site.css): the input switch (CSS only, no script), the example
+   buttons, the report's sections and the detail tables. */
+
+.check-form .modes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 14px}
+.check-form .modes .lab{font-size:13px;font-weight:500;color:var(--muted);margin-right:4px}
+.check-form label.mode{flex-direction:row;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;
+  padding:5px 13px;background:#fff;color:var(--muted);font-size:13.5px;cursor:pointer}
+.check-form label.mode:hover{border-color:var(--tint-line);color:var(--accent)}
+.check-form label.mode:has(input:checked){border-color:var(--accent);background:var(--tint);color:var(--accent)}
+.check-form label.mode input{margin:0;accent-color:var(--accent)}
+.check-form .modes .help{font-size:12.5px;color:var(--faint)}
+
+/* only the chosen input's box shows (a browser without :has shows both; the chosen one is still the one checked) */
+.check-form:has(input[name=mode][value=upload]:checked) .paste-box,
+.check-form:has(input[name=mode][value=paste]:checked) .upload-box{display:none}
+.check-form .box{margin:0 0 16px}
+.check-form .box > label{width:100%}
+.check-form textarea{font-family:var(--mono);font-size:13.5px}
+.check-form .examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 0}
+.check-form .examples .btn{width:100%;justify-content:center;text-align:center}
+.check-form p.help{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:var(--faint)}
+.check-form .row .help{font-size:12.5px;color:var(--faint)}
+.check-form .go{align-items:center;margin-top:14px}
+.check-form .cap code{font-size:12px}
+
+/* the result */
+.check-results > .alert:first-child{margin-top:18px}
+.report-intro p{font-family:var(--font);font-size:14.5px;color:var(--muted);margin:14px 0 0}
+.grid.report .panel.wide{grid-column:1 / -1}
+.grid.report .pb p{margin:0 0 8px;font-size:15.5px}
+.grid.report .pb ul{margin:0;padding-left:20px;font-family:var(--font);font-size:14.5px;line-height:1.6;
+  color:var(--text)}
+.grid.report .pb ul ul{margin:4px 0 0;color:var(--muted)}
+.grid.report .pb li + li{margin-top:6px}
+.grid.report .pb ul ul li + li{margin-top:2px}
+.grid.report .pb b{color:var(--heading);font-weight:600}
+.grid.report .pb h4{font-size:16px;margin:12px 0 6px}
+
+.check-detail details.detail{background:var(--panel);border-radius:10px;box-shadow:var(--shadow);padding:6px 18px 12px;
+  margin:12px 0 0}
+.check-detail details.detail > summary{font-size:15px}
+.check-detail details.detail .count{font-weight:400;color:var(--faint);margin-left:6px}
+.check-detail details.detail > .cap{margin:2px 0 10px}
+.check-detail .tbl-wrap{max-height:520px;overflow-y:auto}
+.check-detail table.tbl thead th{position:sticky;top:0;z-index:1}
+
+@media (max-width:640px){
+  .check-form .examples{grid-template-columns:1fr}
+  .check-detail details.detail{padding:6px 12px 10px}
+}

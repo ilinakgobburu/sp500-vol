@@ -1,0 +1,10 @@
+/* The Firm page's own pieces, on site.css's tokens: the chart's switches in its panel header, and the list of a
+   ticker's stays. Nothing here is fetched from anywhere. */
+.firm-toggle{display:inline-flex;align-items:center;gap:6px}
+.firm-toggle .pills{margin:0}
+.firm-toggle .pills a{padding:2px 10px;font-size:13px}
+.firm-stays{margin:10px 0 4px}
+.firm-stays .btn{align-items:flex-start}
+.firm-pick .row input[type=text]{width:100%}
+#similar .tbl-wrap{margin-top:12px}
+@media (max-width:640px){ .panel > .ph .tags{margin-left:0} }
